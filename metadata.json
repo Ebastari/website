@@ -1,0 +1,5 @@
+{
+  "name": "Montana AI",
+  "description": "A modern AI platform for smart land reclamation and nursery management. Features include leaf health detection, automatic height measurement, biodiversity mapping, and data dashboards, all presented in a clean, eco-futuristic interface.",
+  "requestFramePermissions": []
+}
